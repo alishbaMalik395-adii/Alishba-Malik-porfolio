@@ -532,8 +532,8 @@ export default function Portfolio() {
               <p className="hero-desc">
                 I design and build complete digital products — from pixel-perfect
                 interfaces in React to the APIs and databases running behind them.
-                Currently crafting web &amp; mobile experiences with the MERN-adjacent
-                stack.
+                Currently crafting web &amp; mobile experiences with the React ecosystem
+    
               </p>
             </Reveal>
 
